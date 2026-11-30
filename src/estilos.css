@@ -1,0 +1,299 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #1f2933;
+}
+
+.layout-general {
+  max-width: 1150px;
+  margin: 20px auto;
+  background: #ffffff;
+  border: 2px solid #1f2933;
+}
+
+/* Sección de títulos */
+.seccion-titulos {
+  background: linear-gradient(90deg, #991b1b, #14532d);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 2px solid #1f2933;
+}
+
+.seccion-titulos h1 {
+  margin: 0;
+  font-size: 1.9rem;
+}
+
+.seccion-titulos p {
+  margin: 6px 0 0;
+  font-size: 0.98rem;
+  opacity: 0.95;
+}
+
+/* Sección del menú */
+.seccion-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background-color: #fef2f2;
+  border-bottom: 2px solid #1f2933;
+}
+
+.btn-menu {
+  padding: 8px 16px;
+  border: 1px solid #991b1b;
+  background-color: #ffffff;
+  color: #991b1b;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-menu:hover,
+.btn-menu.activo {
+  background-color: #991b1b;
+  color: #ffffff;
+}
+
+/* Fila principal: Contenido + Redes sociales */
+.fila-principal {
+  display: flex;
+  min-height: 420px;
+}
+
+.seccion-contenido {
+  flex: 3;
+  padding: 22px;
+  border-right: 2px solid #1f2933;
+}
+
+.seccion-redes {
+  flex: 1;
+  min-width: 220px;
+  padding: 22px;
+  background-color: #f0fdf4;
+}
+
+.seccion-redes h3 {
+  margin-top: 0;
+  color: #14532d;
+  border-bottom: 1px solid #86efac;
+  padding-bottom: 8px;
+}
+
+.lista-redes {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lista-redes a {
+  display: block;
+  padding: 8px 12px;
+  background-color: #ffffff;
+  border: 1px solid #14532d;
+  border-radius: 6px;
+  color: #14532d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.lista-redes a:hover {
+  background-color: #14532d;
+  color: #ffffff;
+}
+
+/* Footer */
+.seccion-footer {
+  background-color: #1f2933;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px;
+  border-top: 2px solid #1f2933;
+  font-weight: bold;
+}
+
+/* Página 1: Cards */
+.bienvenida-box {
+  background-color: #fffbeb;
+  border: 1px solid #fcd34d;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.grid-dos-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.tarjeta-navidad {
+  border: 1px solid #d1d5db;
+  border-top: 4px solid #b91c1c;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #fafafa;
+}
+
+.tarjeta-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.emoji-grande {
+  font-size: 1.8rem;
+}
+
+.etiqueta-navidad {
+  background-color: #fee2e2;
+  color: #991b1b;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* Página 2: Carrusel */
+.img-carrusel {
+  height: 340px;
+  object-fit: cover;
+}
+
+.fondo-caption {
+  background: rgba(0, 0, 0, 0.65);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* Página 3: Grilla de 6 imágenes */
+.grilla-seis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.item-grilla {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.item-grilla img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+.item-grilla span {
+  display: block;
+  padding: 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* Página 4: Estados */
+.caja-estado {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 18px;
+  background-color: #f8fafc;
+}
+
+.controles-contador {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+
+.numero-estado {
+  font-weight: bold;
+  font-size: 1.05rem;
+}
+
+.form-deseo {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.input-deseo {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+}
+
+.btn-accion {
+  padding: 8px 14px;
+  background-color: #14532d;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-accion:hover {
+  background-color: #166534;
+}
+
+.lista-deseos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Página 5: Libre */
+.lista-tips {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tip-card {
+  padding: 12px 14px;
+  border-left: 4px solid #14532d;
+  background-color: #f0fdf4;
+  border-radius: 4px;
+}
+
+.texto-guia {
+  color: #4b5563;
+}
+
+@media (max-width: 768px) {
+  .fila-principal {
+    flex-direction: column;
+  }
+
+  .seccion-contenido {
+    border-right: none;
+    border-bottom: 2px solid #1f2933;
+  }
+
+  .grilla-seis {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f5ef;
+}
+
+.layout {
+  min-height: 65vh;
+}
+
+.contenido {
+  width: 100%;
+}
+
+h2 {
+  color: #17613d;
+  font-weight: bold;
+}
